@@ -1,9 +1,9 @@
 """Comparaison du comptage automatique avec le comptage manuel."""
 
 import csv
-from config import RACINE
+from src import config
 
-FICHIER_MANUEL = RACINE / "data" / "comptage_manuel.csv"
+FICHIER_MANUEL = config.RACINE / "data" / "comptage_manuel.csv"
 CATEGORIES = ["voiture", "moto", "bus", "pieton"]
 
 
