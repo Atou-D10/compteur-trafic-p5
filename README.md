@@ -76,7 +76,13 @@ Les 50 % des bus et des piétons correspondent à 1 et 2 objets de trop : sur de
 
 ## Limites
 
-À compléter (cas d'échec observés).
+- **Motos rapides détectées trop tard** : une moto vue pour la première fois déjà de l'autre côté de la ligne n'est jamais comptée. C'est la cause des 2 motos oubliées (−10 %). Le passage à yolo11s en 1280 px a réduit le problème sans le supprimer.
+- **Objets comptés en trop** (bus et piétons, +50 %) : quand le suivi perd un objet puis lui redonne un nouveau numéro, il peut être compté deux fois. Un motard mal reconnu peut aussi être compté comme piéton.
+- **Petits nombres** : avec 2 bus et 4 piétons dans la minute, une seule erreur fait 25 à 50 %. Il faudrait mesurer sur plus de minutes pour un chiffre fiable.
+- **Parking** : des voitures garées près de la ligne, en haut de l'image, peuvent gêner le comptage.
+- **Dernière minute du graphique** : la vidéo dure 3 min 12, donc la dernière barre ne couvre que 12 secondes.
+- **Temps de calcul** : environ 8 à 15 minutes sur le GPU T4 gratuit pour 3 minutes de vidéo, donc pas de temps réel.
+- **Cars rapides** : ils sont reconnus comme « bus », car YOLO ne connaît pas cette catégorie.
 
 ## Équipe
 
