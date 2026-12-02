@@ -25,3 +25,14 @@ def compter_auto(passages, debut, fin):
         if debut <= temps < fin and classe in auto:
             auto[classe] += 1                    # +1 dans la bonne catégorie
     return auto
+
+
+def erreurs_pourcent(manuel, auto):
+    """Erreur en % par catégorie : |auto - manuel| / manuel x 100."""
+    erreurs = {}
+    for cat in CATEGORIES:
+        if manuel[cat] == 0:
+            erreurs[cat] = None              # division par 0 impossible
+        else:
+            erreurs[cat] = abs(auto[cat] - manuel[cat]) / manuel[cat] * 100
+    return erreurs
