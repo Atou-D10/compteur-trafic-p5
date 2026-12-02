@@ -16,17 +16,17 @@ Schéma : `docs/schema_pipeline.png` (à ajouter).
 
 ## Structure du dépôt
 
-| Dossier / fichier | Rôle |
-|---|---|
-| `src/config.py` | Paramètres : modèle, classes suivies, position de la ligne |
-| `src/detection.py` | Détection et suivi des objets |
-| `src/comptage.py` | Comptage au franchissement de la ligne |
-| `src/visualisation.py` | Vidéo annotée et graphique par minute |
-| `src/evaluation.py` | Comparaison avec le comptage manuel |
-| `app.py` | Interface Gradio (démo) |
-| `notebooks/compteur_trafic.ipynb` | Notebook Google Colab |
-| `data/` | Vidéos (non versionnées) et comptage manuel |
-| `docs/` | Schéma, fiche technique, soutenance |
+| Dossier / fichier                 | Rôle                                                       |
+| --------------------------------- | ---------------------------------------------------------- |
+| `src/config.py`                   | Paramètres : modèle, classes suivies, position de la ligne |
+| `src/detection.py`                | Détection et suivi des objets                              |
+| `src/comptage.py`                 | Comptage au franchissement de la ligne                     |
+| `src/visualisation.py`            | Vidéo annotée et graphique par minute                      |
+| `src/evaluation.py`               | Comparaison avec le comptage manuel                        |
+| `app.py`                          | Interface Gradio (démo)                                    |
+| `notebooks/compteur_trafic.ipynb` | Notebook Google Colab                                      |
+| `data/`                           | Vidéos (non versionnées) et comptage manuel                |
+| `docs/`                           | Schéma, fiche technique, soutenance                        |
 
 ## Installation (Google Colab)
 
@@ -63,12 +63,16 @@ Voir `data/README.md` pour la source et la licence de chaque vidéo.
 
 ## Résultats
 
-| Catégorie | Manuel (1 min) | Automatique | Erreur (%) |
-|---|---|---|---|
-| Voitures | | | |
-| Motos | | | |
-| Bus | | | |
-| Piétons | | | |
+Mesure sur la minute 1:00–2:00 de `rue.mp4`, comptée à la main par Fallou et non utilisée pour régler le système (yolo11s, images en 1280 px).
+
+| Catégorie | Manuel (1 min) | Automatique | Écart | Erreur (%) |
+| --------- | -------------- | ----------- | ----- | ---------- |
+| Voitures  | 65             | 65          | 0 %   | 0 %        |
+| Motos     | 20             | 18          | −10 % | 10 %       |
+| Bus       | 2              | 3           | +50 % | 50 %       |
+| Piétons   | 4              | 6           | +50 % | 50 %       |
+
+Les 50 % des bus et des piétons correspondent à 1 et 2 objets de trop : sur de si petits nombres, chaque erreur pèse lourd en pourcentage.
 
 ## Limites
 
@@ -76,11 +80,11 @@ Voir `data/README.md` pour la source et la licence de chaque vidéo.
 
 ## Équipe
 
-| Membre | GitHub | Tâche |
-|---|---|---|
-| Fallou Mbaye | [@galassmyname](https://github.com/galassmyname) | 1 · Données, détection et suivi |
-| Atou Diagne | [@Atou-D10](https://github.com/Atou-D10) | 2 · Comptage et graphique par minute |
-| Maimouna Diallo | [@Mayra-99](https://github.com/Mayra-99) | 3 · Mesure, démo Gradio et livrables |
+| Membre          | GitHub                                           | Tâche                                |
+| --------------- | ------------------------------------------------ | ------------------------------------ |
+| Fallou Mbaye    | [@galassmyname](https://github.com/galassmyname) | 1 · Données, détection et suivi      |
+| Atou Diagne     | [@Atou-D10](https://github.com/Atou-D10)         | 2 · Comptage et graphique par minute |
+| Maimouna Diallo | [@Mayra-99](https://github.com/Mayra-99)         | 3 · Mesure, démo Gradio et livrables |
 
 ## Répartition des tâches
 
@@ -89,7 +93,6 @@ Les tâches se font l'une après l'autre.
 ---
 
 ### Tâche 1 · Données, détection et suivi — Fallou Mbaye
-
 
 - [ ] Trouver ou filmer une vidéo de rue d'environ 3 minutes avec voitures, motos, bus et piétons (caméra fixe, de préférence en hauteur).
 - [ ] Renseigner sa source et sa licence dans `data/README.md`.
@@ -104,7 +107,6 @@ Les tâches se font l'une après l'autre.
 
 ### Tâche 2 · Comptage et graphique — Atou Diagne
 
-
 - [ ] `src/comptage.py` : détecter quand le centre d'un objet passe d'un côté de la ligne à l'autre. **Un identifiant n'est compté qu'une seule fois** (c'est le piège du sujet : éviter le double comptage).
 - [ ] Garder, pour chaque passage, l'instant (en secondes) et la catégorie.
 - [ ] `src/visualisation.py` : produire la vidéo annotée (ligne, boîtes, compteurs à l'écran) dans `outputs/`.
@@ -116,7 +118,6 @@ Les tâches se font l'une après l'autre.
 ---
 
 ### Tâche 3 · Mesure, démo et livrables — Maimouna Diallo
-
 
 - [ ] `src/evaluation.py` : comparer le comptage automatique au comptage manuel sur la même minute, et calculer l'erreur en % par catégorie : `|auto − manuel| / manuel × 100`.
 - [ ] Remplir le tableau « Résultats » du README.
