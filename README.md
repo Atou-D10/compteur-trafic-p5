@@ -32,7 +32,8 @@ Schéma : `docs/schema_pipeline.png` (à ajouter).
 
 1. Ouvrir `notebooks/compteur_trafic.ipynb` dans Colab.
 2. Menu **Exécution → Modifier le type d'exécution → GPU T4**.
-3. Exécuter les cellules dans l'ordre.
+3. Copier la vidéo `rue.mp4` (non versionnée, trop lourde pour Git) à la racine de son Google Drive (« Mon Drive »). Si elle est rangée ailleurs, adapter `CHEMIN_DRIVE` dans la section 2 du notebook.
+4. Exécuter les cellules dans l'ordre : installation, copie de la vidéo, puis comptage (environ 8 à 15 minutes sur le GPU T4) et évaluation (section 5).
 
 En local (Python 3.10 ou plus) :
 
