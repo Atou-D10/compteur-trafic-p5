@@ -36,3 +36,14 @@ def erreurs_pourcent(manuel, auto):
         else:
             erreurs[cat] = abs(auto[cat] - manuel[cat]) / manuel[cat] * 100
     return erreurs
+
+
+def ecarts_pourcent(manuel, auto):
+    """Écart signé en % : négatif = objets oubliés, positif = objets en trop."""
+    ecarts = {}
+    for cat in CATEGORIES:
+        if manuel[cat] == 0:
+            ecarts[cat] = None
+        else:
+            ecarts[cat] = (auto[cat] - manuel[cat]) / manuel[cat] * 100
+    return ecarts
