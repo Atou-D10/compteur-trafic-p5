@@ -135,7 +135,7 @@ Les tâches se font l'une après l'autre.
 - [ ] Remplir le tableau « Résultats » du README.
 - [ ] Repérer et noter 2 ou 3 cas d'échec (occlusion, moto cachée par un bus, piétons groupés...).
 - [ ] `app.py` : interface Gradio partageable. On dépose une vidéo, on obtient la vidéo annotée, les totaux et le graphique. Tester sur une **autre vidéo** que celle de la tâche 1 (le jury choisira l'entrée).
-- [ ] `docs/schema_pipeline.png` : schéma du pipeline.
+- [ ] `docs/schema_pipeline.png` : ![Schéma du pipeline](docs/schema_pipeline.png).
 - [ ] `docs/fiche_technique.md` : choix d'outils justifiés, mesures, limites (une page).
 - [ ] README complet : objectif, installation, utilisation, schéma, sources.
 
