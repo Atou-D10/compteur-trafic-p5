@@ -54,9 +54,14 @@ Pour ne plus avoir à le refaire, remplacez `-Scope Process` par `-Scope Current
 
 ## Utilisation
 
-```bash
-python app.py
+Dans Colab (GPU T4), après la cellule d'installation, exécuter la section 6 du notebook :
+
+```python
+from app import demo
+demo.launch(share=True, debug=True)
 ```
+
+Ouvrir le lien `https://….gradio.live` dans un nouvel onglet, déposer une vidéo de rue courte (15 à 30 s, caméra fixe) et cliquer sur Submit. On obtient la vidéo annotée, les totaux par catégorie et le graphique par minute.
 
 ## Données
 
