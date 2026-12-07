@@ -12,7 +12,7 @@ Mesurer le trafic d'une rue sans comptage manuel.
 Vidéo → détection YOLO → suivi ByteTrack → franchissement de la ligne → comptage par catégorie → graphique par minute
 ```
 
-Schéma : `docs/schema_pipeline.png` (à ajouter).
+![Schéma du pipeline](docs/schema_pipeline.png)
 
 ## Structure du dépôt
 
