@@ -131,13 +131,13 @@ Les tâches se font l'une après l'autre.
 
 ### Tâche 3 · Mesure, démo et livrables — Maimouna Diallo
 
-- [ ] `src/evaluation.py` : comparer le comptage automatique au comptage manuel sur la même minute, et calculer l'erreur en % par catégorie : `|auto − manuel| / manuel × 100`.
-- [ ] Remplir le tableau « Résultats » du README.
-- [ ] Repérer et noter 2 ou 3 cas d'échec (occlusion, moto cachée par un bus, piétons groupés...).
-- [ ] `app.py` : interface Gradio partageable. On dépose une vidéo, on obtient la vidéo annotée, les totaux et le graphique. Tester sur une **autre vidéo** que celle de la tâche 1 (le jury choisira l'entrée).
-- [ ] `docs/schema_pipeline.png` : ![Schéma du pipeline](docs/schema_pipeline.png).
-- [ ] `docs/fiche_technique.md` : choix d'outils justifiés, mesures, limites (une page).
-- [ ] README complet : objectif, installation, utilisation, schéma, sources.
+- [x] `src/evaluation.py` : comparer le comptage automatique au comptage manuel sur la même minute, et calculer l'erreur en % par catégorie : `|auto − manuel| / manuel × 100`.
+- [x] Remplir le tableau « Résultats » du README.
+- [x] Repérer et noter 2 ou 3 cas d'échec (occlusion, moto cachée par un bus, piétons groupés...).
+- [x] `app.py` : interface Gradio partageable. On dépose une vidéo, on obtient la vidéo annotée, les totaux et le graphique. Tester sur une **autre vidéo** que celle de la tâche 1 (le jury choisira l'entrée).
+- [x] `docs/schema_pipeline.png` : schéma du pipeline.
+- [x] `docs/fiche_technique.md` : choix d'outils justifiés, mesures, limites (une page).
+- [x] README complet : objectif, installation, utilisation, schéma, sources.
 
 **Terminé quand :** la démo Gradio tourne sur une vidéo inconnue et tous les livrables sont dans le dépôt.
 
